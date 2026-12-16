@@ -1,0 +1,6 @@
+disease,n_cases,areas,centre,radius_km,start,end,days,observed,expected,obs_exp_ratio,llr,p_value,recurrence_interval_days,replications
+Campylobacteriosis,1268,EDM-07,EDM-07,0.0,2026-11-05,2026-11-30,26,5.0,0.85,5.87,4.708,0.144,7.0,999
+Invasive Group A Streptococcal Disease,503,CAL-05,CAL-05,0.0,2026-11-10,2026-11-30,21,5.0,1.13,4.44,3.591,0.352,3.0,999
+Pertussis,267,"EDM-01, EDM-07, EDM-08",EDM-08,9.8,2026-11-22,2026-11-30,9,3.0,0.67,4.45,2.163,0.945,1.0,999
+Salmonellosis,713,EDM-07,EDM-07,0.0,2026-11-11,2026-11-30,20,5.0,0.96,5.21,4.226,0.223,4.0,999
+Shiga toxin-producing E. coli,223,"CAL-03, CAL-04",CAL-04,9.3,2026-11-09,2026-11-30,22,15.0,4.02,3.73,9.057,0.001,1000.0,999

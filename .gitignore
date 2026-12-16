@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+data/raw/*.csv
+data/warehouse/
+.env
+.DS_Store
+
+# personal interview notes (kept local)
+docs/interview_guide.md

@@ -1,0 +1,14 @@
+dataset,dimension,rules,weighted_pass_rate,fails,warns
+cases,Accuracy,1.0,0.998978,0.0,1.0
+cases,Completeness,3.0,0.9902242000000001,0.0,2.0
+cases,Consistency,3.0,0.9933533333333333,0.0,2.0
+cases,Timeliness,1.0,0.994947,0.0,0.0
+cases,Uniqueness,2.0,0.994089,1.0,1.0
+cases,Validity,4.0,0.9959906666666666,0.0,4.0
+ed_syndromic,Completeness,1.0,0.999694,0.0,0.0
+ed_syndromic,Consistency,2.0,0.999968,0.0,1.0
+ed_syndromic,Timeliness,1.0,0.83871,1.0,0.0
+ed_syndromic,Uniqueness,1.0,0.99988,0.0,1.0
+ed_syndromic,Validity,1.0,0.99997,0.0,1.0
+population,Accuracy,1.0,1.0,0.0,0.0
+population,Completeness,1.0,1.0,0.0,0.0

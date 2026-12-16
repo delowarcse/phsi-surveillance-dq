@@ -1,0 +1,62 @@
+{
+  "signals": {
+    "pertussis_surge": {
+      "start": "2024-04-01",
+      "end": "2025-05-31",
+      "rate_ratio": 6.0
+    },
+    "igas_surge": {
+      "start": "2022-11-01",
+      "end": "2023-04-30",
+      "rate_ratio": 2.5
+    },
+    "stec_cluster": {
+      "areas": [
+        "CAL-03",
+        "CAL-04"
+      ],
+      "start": "2026-11-08",
+      "end": "2026-11-30"
+    },
+    "ili_spike": {
+      "area": "NOR-02",
+      "start": "2026-11-26"
+    },
+    "gi_coding_change": {
+      "zone": "Edmonton",
+      "start": "2025-09-01",
+      "rate_ratio": 1.6
+    }
+  },
+  "seed": 20261130,
+  "start": "2022-01-01",
+  "end": "2026-11-30",
+  "case_defects": {
+    "missing_sex": 234,
+    "missing_area": 125,
+    "invalid_area": 47,
+    "missing_age": 156,
+    "age_out_of_range": 31,
+    "onset_after_report": 78,
+    "future_report": 16,
+    "unparseable_date": 16,
+    "lab_nonstandard": 312,
+    "disease_format": 468,
+    "late_report": 78,
+    "exact_duplicate": 124,
+    "episode_duplicate": 62
+  },
+  "syndromic_defects": {
+    "outage_rows": 21,
+    "late_rows": 30,
+    "negative_count": 5,
+    "count_exceeds_total": 8,
+    "duplicate_rows": 20
+  },
+  "rows": {
+    "geography": 31,
+    "population": 1860,
+    "cases": 15775,
+    "ed_syndromic": 166904
+  }
+}

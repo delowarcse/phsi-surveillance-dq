@@ -1,0 +1,6 @@
+stream,signal,geography,change_week,segment_end,weeks_sustained,ratio_to_previous,method
+Notifiable disease,Invasive Group A Streptococcal Disease,Alberta,2022-11-06,2023-04-30,26,2.55,"PELT (Poisson, seasonal offset)"
+Notifiable disease,Invasive Group A Streptococcal Disease,Alberta,2023-05-07,2026-11-29,187,0.53,"PELT (Poisson, seasonal offset)"
+Notifiable disease,Pertussis,Alberta,2024-04-07,2025-05-25,60,5.07,"PELT (Poisson, seasonal offset)"
+Notifiable disease,Pertussis,Alberta,2025-06-01,2026-11-29,79,0.17,"PELT (Poisson, seasonal offset)"
+ED syndromic,GI,Edmonton,2025-09-07,2026-11-29,65,1.61,"PELT (normal, log ratio vs. median of other zones)"

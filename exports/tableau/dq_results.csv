@@ -1,0 +1,23 @@
+run_id,ran_at,rule_id,dataset,dimension,severity,description,failed,total,fail_rate,pass_rate,warn_at,fail_at,status,action
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-C01,cases,Completeness,minor,Sex is recorded,234,15651,0.014951,0.985049,0.01,0.05,WARN,Report as Unknown; follow up with source if > threshold
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-C02,cases,Completeness,critical,Area of residence is recorded,125,15651,0.007987,0.992013,0.002,0.01,WARN,Quarantine; request residence from reporting source
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-C03,cases,Completeness,minor,Age is recorded,156,15651,0.009967,0.990033,0.01,0.05,PASS,Report as Unknown age group
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-V01,cases,Validity,critical,Area code exists in reference geography,47,15526,0.003027,0.996973,0.0,0.005,WARN,Quarantine; check geocoding / reference table version
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-V02,cases,Validity,major,Age is an integer between 0 and 120,31,15495,0.002001,0.997999,0.0,0.005,WARN,Set to Unknown; notify source data steward
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-V03,cases,Validity,minor,Lab confirmation uses the Y/N code set,312,15651,0.019935,0.980065,0.01,0.05,WARN,Map to code set in staging; request source fix
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-V04,cases,Validity,critical,Report date is a valid ISO date,16,15651,0.001022,0.998978,0.0,0.002,WARN,Quarantine; cannot place case in time
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-A01,cases,Accuracy,critical,Report date is not after the as-of date,16,15651,0.001022,0.998978,0.0,0.002,WARN,Quarantine; likely keying error
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-K01,cases,Consistency,major,Onset date is on or before report date,78,15635,0.004989,0.995011,0.002,0.01,WARN,Null onset date in staging; flag to investigator
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-K02,cases,Consistency,minor,Disease label matches the reference list exactly,468,15651,0.029902,0.970098,0.01,0.05,WARN,Standardized in staging via reference join
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-K03,cases,Consistency,critical,Every counted case has a population denominator,0,15385,0.0,1.0,0.0,0.0,PASS,Block publication of rates until resolved
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-U01,cases,Uniqueness,major,Case ID is unique (no re-sent records),124,15775,0.007861,0.992139,0.0,0.005,FAIL,Keep first loaded record
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-U02,cases,Uniqueness,major,No repeat episode for same person and disease within 30 days,62,15651,0.003961,0.996039,0.002,0.01,WARN,Exclude later record; confirm with case investigator
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,CASE-T01,cases,Timeliness,minor,Case reported within 30 days of onset,79,15635,0.005053,0.994947,0.01,0.05,PASS,Monitor by source; feed into reporting-delay adjustment
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-C01,ed_syndromic,Completeness,major,All expected facility-day-syndrome rows received (full period),51,166935,0.000306,0.999694,0.0005,0.005,PASS,Contact facility / interface team for resubmission
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-T01,ed_syndromic,Timeliness,critical,Facilities have reported for the as-of date,15,93,0.16129,0.83871,0.0,0.05,FAIL,Suppress alerts for late facilities; escalate feed latency
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-V01,ed_syndromic,Validity,major,Visit counts are non-negative,5,166904,3e-05,0.99997,0.0,0.001,WARN,Exclude row; notify interface team
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-K01,ed_syndromic,Consistency,major,Syndrome count does not exceed total ED visits,8,166904,4.8e-05,0.999952,0.0,0.001,WARN,Exclude row; notify interface team
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-K02,ed_syndromic,Consistency,minor,Total ED visits agree across syndromes for a facility-day,0,55628,0.0,1.0,0.0,0.01,PASS,Investigate extract logic
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,SYN-U01,ed_syndromic,Uniqueness,minor,One row per facility-day-syndrome,20,166904,0.00012,0.99988,0.0,0.001,WARN,Keep first loaded row
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,POP-C01,population,Completeness,critical,Denominator present for every area x year x age group x sex,0,1860,0.0,1.0,0.0,0.0,PASS,Block rate calculation
+20261216004404-3542aa,2026-12-16T08:43:49+00:00,POP-A01,population,Accuracy,major,Year-over-year area population change within +/-10 %,0,124,0.0,1.0,0.0,0.05,PASS,Check against official estimates before use
