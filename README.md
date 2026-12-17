@@ -10,6 +10,32 @@ analyst bulletin and **Tableau**-ready extracts. It runs locally on SQLite and s
 > signals and defects so every method can be verified against ground truth. Zone names follow
 > Alberta's five public health zones; local areas, people, cases and facilities are fictional.
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-ready%20extracts-E97627?logo=tableau&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-27%20passing-0aac23)
+
+## Highlights
+
+**An outbreak found in space and time.** The space-time scan picks out a planted STEC cluster in two Calgary
+areas: 15 cases against 4 expected, p = 0.001.
+
+![Space-time cluster of STEC cases in two Calgary local areas](outputs/figures/stec_cluster.png)
+
+**When trends really changed, and when the data changed instead.** PELT changepoint detection dates the pertussis
+and iGAS surges. It also flags Edmonton's sudden, one-zone rise in GI visits as a likely coding change
+rather than an outbreak.
+
+![Changepoints in pertussis, iGAS and Edmonton GI visits](outputs/figures/changepoints.png)
+
+**Data quality measured before anyone trusts the numbers.** 22 rules across six dimensions, each checked
+against warn and fail thresholds.
+
+![Data quality rule failure rates against thresholds](outputs/figures/dq_rules.png)
+
+The full analyst bulletin (alerts, maps, rates and data quality) is in
+[`outputs/reports/surveillance_bulletin.html`](outputs/reports/surveillance_bulletin.html). Download it and open it in a browser.
+
 ---
 
 ## What it demonstrates
